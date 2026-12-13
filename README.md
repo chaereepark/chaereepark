@@ -1,16 +1,13 @@
-## Hi there 👋
+# Chaeree Park
 
-<!--
-**chaereepark/chaereepark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Engineer at **Bear Robotics** · Seoul, Korea
 
-Here are some ideas to get you started:
+I build learning systems for mobile robots. My work focuses on how robots choose where to go next and how they recognize when something has gone wrong. At KAIST, I studied how soft robots sense their own shape.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://chaereepark.github.io/)　·　[Publications](https://chaereepark.github.io/#publications)　·　[CV](https://chaereepark.github.io/cv.html)　·　[LinkedIn](https://www.linkedin.com/in/chaeree-park-902796237/)
+
+### Selected work
+
+- [Autonomous mapping and remapping](https://chaereepark.github.io/remapping.html) — Learning when to explore and when to revisit a region.
+- [Soft robot proprioception](https://chaereepark.github.io/proprioception.html) — Transferring sensor representations from simulation to a physical robot. *Soft Robotics*, 2025 · [Preprint](https://arxiv.org/abs/2310.14075) · [Video](https://youtu.be/ztSxwiQSDug)
+- [Onboard vision-language models](https://chaereepark.github.io/vision-language.html) — Identifying why a mobile robot got stuck.
